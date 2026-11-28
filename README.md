@@ -6,6 +6,8 @@ The module adds an upload widget to the product page (and to the cart "edit item
 
 Product page: [kishansavaliya.com/magento-2-order-attachments.html](https://kishansavaliya.com/magento-2-order-attachments.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Upload widget on the product page with drag and drop, file browser, per-file progress bar, thumbnails for images and a file-type badge for other files.
@@ -176,7 +178,7 @@ The following remain after removal and must be cleaned up by hand if no longer w
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-order-attachments.html](https://kishansavaliya.com/magento-2-order-attachments.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-order-attachments/issues)
 
