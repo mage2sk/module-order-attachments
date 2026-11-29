@@ -178,7 +178,7 @@ The following remain after removal and must be cleaned up by hand if no longer w
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-order-attachments.html](https://kishansavaliya.com/magento-2-order-attachments.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-order-attachments/issues)
 
